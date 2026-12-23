@@ -4,6 +4,7 @@
   "private": true,
   "type": "module",
   "description": "Apple Mail MCP server. Drafts-only, zero runtime dependencies.",
+  "license": "MIT",
   "engines": { "node": ">=20.0.0" },
   "os": ["darwin"],
   "scripts": {

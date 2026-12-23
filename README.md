@@ -191,4 +191,4 @@ wrong on real hardware.
 
 ## License
 
-No license granted yet. All rights reserved.
+MIT, see [LICENSE](LICENSE).
